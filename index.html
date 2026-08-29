@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Loise Njoki - Software Development Portfolio">
+  <title>Loise Njoki | Software Developer</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="header">
+  <nav class="nav container">
+    <a class="logo" href="#home">LN<span>.</span></a>
+    <button class="menu-btn" id="menuBtn" aria-label="Open menu">☰</button>
+    <div class="nav-links" id="navLinks">
+      <a href="#home">Home</a><a href="#about">About</a><a href="#skills">Skills</a>
+      <a href="#projects">Projects</a><a href="#contact">Contact</a>
+      <button id="themeBtn" class="theme-btn" aria-label="Toggle theme">☾</button>
+    </div>
+  </nav>
+</header>
+
+<main>
+<section id="home" class="hero">
+  <div class="container hero-grid">
+    <div class="hero-text reveal">
+      <p class="eyebrow">SOFTWARE DEVELOPMENT STUDENT</p>
+      <h1>Building practical <span>digital solutions.</span></h1>
+      <p class="lead">I'm Loise Njoki, a Software Development student focused on web development, databases and Python applications.</p>
+      <div class="buttons">
+        <a class="btn primary" href="#projects">View My Projects</a>
+        <a class="btn secondary" href="cv/Loise_Njoki_CV.pdf" download="Loise_Njoki_CV.pdf">Download CV</a>
+      </div>
+    </div>
+    <div class="hero-card reveal"><img class="profile-art" src="images/svg/profile-illustration.svg" alt="Software developer illustration">
+      <div class="avatar"><img src="images/svg/ln-logo.svg" alt="LN logo"></div><div style="font-size:.85rem;font-weight:800;color:#7c3aed;margin-bottom:8px;">CREATIVE • CURIOUS • READY TO LEARN</div>
+      <h2>Loise Njoki</h2>
+      <p>Software Development</p>
+      <div class="mini-stats"><div><b>6+</b><small>Technologies</small></div><div><b>5</b><small>Featured Projects</small></div></div>
+    </div>
+  </div>
+</section>
+
+<section id="about" class="section">
+  <div class="container two-col">
+    <div class="reveal"><p class="eyebrow">ABOUT ME</p><h2>Learning by building.</h2></div>
+    <div class="reveal"><p>I am a Software Development student at Nyeri National Polytechnic. I enjoy turning ideas into useful applications and improving my skills through practical projects.</p><p>My current technical skills include HTML, CSS, PHP, MySQL and Python. I am looking for opportunities where I can learn from experienced developers, contribute to real projects and grow professionally.</p></div>
+  </div>
+</section>
+
+<section id="skills" class="section alt">
+  <div class="container"><p class="eyebrow">TECHNICAL SKILLS</p><h2>Tools I work with</h2>
+    <div class="skills-grid">
+      <div class="skill reveal"><img class="skill-icon" src="images/svg/html.svg" alt="HTML"><b>HTML5</b><span>Semantic, accessible page structure</span></div>
+      <div class="skill reveal"><img class="skill-icon" src="images/svg/css.svg" alt="CSS"><b>CSS3</b><span>Responsive layouts and modern UI</span></div>
+      <div class="skill reveal"><img class="skill-icon" src="images/svg/javascript.svg" alt="JavaScript"><b>JavaScript</b><span>Interactive browser experiences</span></div>
+      <div class="skill reveal"><img class="skill-icon" src="images/svg/php.svg" alt="PHP"><b>PHP</b><span>Server-side web development</span></div>
+      <div class="skill reveal"><img class="skill-icon" src="images/svg/mysql.svg" alt="MySQL"><b>MySQL</b><span>Relational database design</span></div>
+      <div class="skill reveal"><img class="skill-icon" src="images/svg/python.svg" alt="Python"><b>Python</b><span>Application logic and automation</span></div>
+    </div>
+  </div>
+</section>
+
+<section id="projects" class="section">
+  <div class="container"><p class="eyebrow">FEATURED WORK</p><h2>Projects</h2>
+    <div class="projects-grid">
+      <article class="project reveal"><div class="project-icon"><img src="images/svg/portfolio-project.svg" alt="Portfolio illustration"></div><h3>Professional Portfolio</h3><p>A responsive portfolio website with theme switching, animations, project cards and downloadable CV.</p><div class="tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></div></article>
+      <article class="project reveal"><div class="project-icon"><img src="images/svg/library-project.svg" alt="Library illustration"></div><h3>Library Management System</h3><p>A PHP and MySQL system for managing books, members, borrowing, returns and overdue records.</p><div class="tags"><span>PHP</span><span>MySQL</span><span>JavaScript</span></div></article>
+      <article class="project reveal"><div class="project-icon"><img src="images/svg/library-project.svg" alt="Student records illustration"></div><h3>Student Record Management System</h3><p>Academic-style PHP and MySQL project for adding, searching and managing student records.</p><div class="tags"><span>PHP</span><span>MySQL</span></div></article>
+      <article class="project reveal"><div class="project-icon"><img src="images/svg/task-project.svg" alt="Python calculator illustration"></div><h3>Python Calculator</h3><p>A command-line calculator demonstrating Python functions, loops, input handling and error checking.</p><div class="tags"><span>Python</span></div></article>
+      <article class="project reveal"><div class="project-icon"><img src="images/svg/portfolio-project.svg" alt="Python inventory illustration"></div><h3>Python Inventory System</h3><p>A simple inventory application with stock quantities, pricing, search and JSON data storage.</p><div class="tags"><span>Python</span><span>JSON</span></div></article>
+    </div>
+  </div>
+</section>
+
+<section id="contact" class="section alt">
+  <div class="container contact-grid">
+    <div class="reveal"><p class="eyebrow">GET IN TOUCH</p><h2>Let's connect.</h2><p>For attachment opportunities, projects or collaboration, feel free to contact me.</p><div class="social-icons"><a href="https://github.com/" aria-label="GitHub"><img src="images/svg/github.svg" alt="GitHub"></a><a href="https://www.linkedin.com/" aria-label="LinkedIn"><img src="images/svg/linkedin.svg" alt="LinkedIn"></a><a href="mailto:loise0565@gmail.com" aria-label="Email"><img src="images/svg/email.svg" alt="Email"></a></div><div class="contact-info"><p>✉ <a href="mailto:loise0565@gmail.com">loise0565@gmail.com</a></p><p>☎ 0702709050</p></div></div>
+    <form class="contact-form reveal" id="contactForm">
+      <input type="text" id="name" placeholder="Your name" required>
+      <input type="email" id="email" placeholder="Your email" required>
+      <textarea id="message" rows="5" placeholder="Your message" required></textarea>
+      <button class="btn primary" type="submit">Prepare Email</button>
+      <p id="formMsg" class="form-msg"></p>
+    </form>
+  </div>
+</section>
+</main>
+<footer><div class="container footer-inner"><span>© 2026 Loise Njoki</span><span>Built with HTML, CSS & JavaScript</span></div></footer>
+<script src="js/script.js"></script>
+</body>
+</html>

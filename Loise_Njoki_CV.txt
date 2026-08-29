@@ -1,0 +1,24 @@
+LOISE NJOKI
+Software Development Student
+
+Phone: 0702709050
+Email: loise0565@gmail.com
+
+PROFILE
+Motivated Software Development student seeking an attachment opportunity to gain
+hands-on experience, contribute to software projects and strengthen professional
+development skills.
+
+EDUCATION
+Nyeri National Polytechnic
+Software Development — 2026
+
+TECHNICAL SKILLS
+HTML5, CSS3, JavaScript, PHP, MySQL, Python
+
+FEATURED PROJECTS
+1. Professional Portfolio Website — responsive HTML/CSS/JavaScript website.
+2. Library Management System — PHP/MySQL web application for library operations.
+
+REFERENCES
+Mr Muriuki

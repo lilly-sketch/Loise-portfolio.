@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 420">
+<defs><linearGradient id="p" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fbcfe8"/><stop offset=".55" stop-color="#ddd6fe"/><stop offset="1" stop-color="#a7f3d0"/></linearGradient></defs>
+<circle cx="210" cy="210" r="195" fill="url(#p)"/><ellipse cx="210" cy="350" rx="125" ry="35" fill="#c4b5fd" opacity=".55"/>
+<!-- hair -->
+<circle cx="210" cy="145" r="82" fill="#241b35"/><circle cx="155" cy="142" r="35" fill="#241b35"/><circle cx="265" cy="142" r="35" fill="#241b35"/>
+<!-- face -->
+<ellipse cx="210" cy="175" rx="63" ry="72" fill="#8b4f3b"/><path d="M157 160c6-57 99-62 106 2-25-22-65-28-106-2z" fill="#241b35"/>
+<!-- glasses -->
+<circle cx="187" cy="178" r="22" fill="none" stroke="#111827" stroke-width="5"/><circle cx="233" cy="178" r="22" fill="none" stroke="#111827" stroke-width="5"/><path d="M209 178h6" stroke="#111827" stroke-width="5"/>
+<!-- eyes -->
+<circle cx="187" cy="180" r="5" fill="#111827"/><circle cx="233" cy="180" r="5" fill="#111827"/>
+<!-- smile -->
+<path d="M192 211q18 15 36 0" fill="none" stroke="#3b1f25" stroke-width="5" stroke-linecap="round"/>
+<!-- hoodie -->
+<path d="M120 330c10-70 42-90 90-90s80 20 90 90z" fill="#171b2d"/><path d="M166 250q44 40 88 0" fill="none" stroke="#7c3aed" stroke-width="8"/>
+<!-- laptop -->
+<path d="M125 315h170l20 45H105z" fill="#7c3aed"/><rect x="145" y="278" width="130" height="65" rx="8" fill="#e0e7ff" stroke="#4f46e5" stroke-width="4"/><circle cx="210" cy="310" r="20" fill="#ec4899"/><text x="210" y="318" text-anchor="middle" font-family="Arial" font-size="18" font-weight="900" fill="white">LN</text>
+</svg>
